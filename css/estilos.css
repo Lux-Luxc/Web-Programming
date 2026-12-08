@@ -35,6 +35,7 @@ body.oscuro {
 /**/
 
 body {background-image: url("../banner/back.jpg");
+color: #000000;
   background-attachment: fixed;
   background-size: cover;
 }
@@ -57,7 +58,7 @@ a {color: black; background-color: white;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-  background-color: white; 
+  background-color: white;
 }
 
 h2{
