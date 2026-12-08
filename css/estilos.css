@@ -1,12 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+/**/
+
+body.oscuro {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../banner/back.jpg') !important;
+  color: white !important;
+}
+
+
+/**/
+.fila-ingredientes {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100% !important;
+  gap: 20px !important;
+}
+
+.columna-lista {
+  width: 55% !important;
+}
+
+.columna-carrusel {
+  width: 40% !important;
+  max-width: 350px !important;
+}
+
+#carruselCookies .carousel-item img {
+  height: 260px;
+  object-fit: cover;
+}
+/**/
+
 body {background-image: url("../banner/back.jpg");
   background-attachment: fixed;
   background-size: cover;
 }
-.marr {color: sienna; text-align: center; text-decoration: underline;}
-.marro {color: peru; text-align: center;}
+.marr {color: sienna; text-align: center; text-decoration: underline;
+  font-family: "Unbounded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;}
+.marro {color: peru; text-align: center;
+  font-family: "Unbounded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;}
 .black:hover {color: white; background-color: #69563A;}
 a {color: black; background-color: white;
 }
+
+.fot{
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  background-color: white; 
+}
+
+h2{
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
 
 .foot {
   max-width: 450px;
@@ -35,7 +95,9 @@ a {color: black; background-color: white;
   align-items: center;
   gap: 20px;
   flex-wrap: wrap;
-
+  font-family: "Cedarville Cursive", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 .cokis {
   display: flex;
